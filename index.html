@@ -151,20 +151,20 @@
     .opportunity-outro strong { color: var(--ink); }
     .opportunity-outro .text-link { flex-shrink: 0; color: var(--blue); }
 
-    /* About */
-    .about { padding: 112px 0; background: var(--white); }
-    .about-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: 76px; align-items: center; }
-    .about-image { position: relative; min-height: 520px; overflow: hidden; border-radius: 18px; background: #dce4ef; }
-    .about-image img { width: 100%; height: 100%; min-height: 520px; object-fit: cover; object-position: 58% center; }
-    .about-image::after { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 58%, rgba(30,45,70,.56)); content: ""; }
-    .about-image-label { position: absolute; z-index: 1; bottom: 22px; left: 22px; color: #fffefa; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
-    .about-copy h2 { max-width: 620px; margin: 16px 0 18px; font: 500 clamp(38px, 5vw, 58px)/1.08 var(--display); letter-spacing: -.055em; }
-    .about-copy h2 .serif { color: var(--blue); background: linear-gradient(transparent 73%, #d8e5f7 73%); }
-    .about-copy > p { max-width: 590px; margin: 0; color: var(--muted); }
-    .about-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 28px 0 30px; }
-    .about-point { min-height: 112px; padding: 16px; border: 1px solid #e4e9f1; border-radius: 10px; background: #f7f9fc; }
-    .about-point strong { display: block; margin-bottom: 7px; color: var(--blue-dark); font: 700 13px/1.3 var(--display); }
-    .about-point span { color: var(--muted); font-size: 11px; line-height: 1.55; }
+    /* Google Maps visibility */
+    .maps-visibility { padding: 104px 0; background: radial-gradient(ellipse at 92% 18%, rgba(166,198,177,.2), transparent 30%), linear-gradient(135deg, #f8f7f2 0%, #edf3fb 100%); }
+    .maps-visibility-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: 68px; }
+    .maps-visibility-copy h2 { max-width: 550px; margin: 17px 0; font: 500 clamp(38px, 4.7vw, 56px)/1.07 var(--display); letter-spacing: -.055em; }
+    .maps-visibility-copy h2 .serif { color: var(--blue); background: linear-gradient(transparent 73%, #d8e5f7 73%); }
+    .maps-visibility-copy > p { max-width: 470px; margin: 0; color: var(--muted); line-height: 1.8; }
+    .maps-visibility-copy .button { margin-top: 25px; }
+    .maps-visibility-note { margin-top: 15px !important; color: #7a8290 !important; font-size: 11px; line-height: 1.6 !important; }
+    .maps-visibility-list { margin: 0; padding: 8px 26px; border: 1px solid rgba(47,62,87,.09); border-radius: 12px; background: var(--white); box-shadow: 0 14px 36px rgba(35,47,37,.06); list-style: none; }
+    .maps-visibility-item { display: grid; grid-template-columns: 42px minmax(0, 1fr); align-items: start; gap: 16px; padding: 21px 0; border-bottom: 1px solid #e8edf3; }
+    .maps-visibility-item:last-child { border-bottom: 0; }
+    .maps-visibility-number { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: var(--mist); color: var(--blue); font: 700 11px/1 var(--display); }
+    .maps-visibility-item h3 { margin: 0 0 5px; color: var(--ink); font: 700 15px/1.35 var(--display); letter-spacing: -.02em; }
+    .maps-visibility-item p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
 
     /* Services */
     .services { padding: 105px 0 112px; background: #eaf1fb; }
@@ -187,7 +187,7 @@
     .local-rank-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
     .local-rank-heading h3 { margin: 13px 0 7px; font: 600 clamp(22px, 2.8vw, 31px)/1.16 var(--display); letter-spacing: -.05em; }
     .local-rank-heading p { max-width: 560px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
-    .local-rank-tools { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+    .local-rank-tools { flex: 0 0 auto; display: flex; flex-direction: row-reverse; align-items: center; gap: 8px; }
     .local-rank-help { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid #dfe6f0; border-radius: 999px; background: #f7f9fc; color: #52627a; font-size: 10px; font-weight: 600; }
     .local-rank-help svg { width: 15px; height: 15px; color: var(--blue); }
     .rank-map-stage { --split: 50%; position: relative; width: 100%; aspect-ratio: 1.8; min-height: 320px; max-height: 580px; margin-top: 21px; overflow: hidden; border: 1px solid #dce3da; border-radius: 12px; background: #f1f3f1; isolation: isolate; }
@@ -282,26 +282,26 @@
     .performance-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 17px; }
     .performance-heading h3 { margin: 11px 0 0; font: 600 clamp(21px, 2.5vw, 29px)/1.15 var(--display); letter-spacing: -.045em; }
     .performance-heading > p { margin: 0 0 2px; color: var(--muted); font-size: 10px; font-weight: 600; }
-    .performance-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .performance-card { min-width: 0; padding: 24px 24px 20px; border: 1px solid #e2e8f1; border-radius: 15px; background: linear-gradient(145deg, #fffefa 55%, #f7faf7); color: var(--ink); box-shadow: 0 10px 28px rgba(35,47,37,.055); transition: transform .25s, border-color .25s, box-shadow .25s; }
+    .performance-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .performance-card { min-width: 0; padding: 28px 28px 24px; border: 1px solid #e2e8f1; border-radius: 15px; background: linear-gradient(145deg, #fffefa 55%, #f7faf7); color: var(--ink); box-shadow: 0 10px 28px rgba(35,47,37,.055); transition: transform .25s, border-color .25s, box-shadow .25s; }
     .performance-card:hover { transform: translateY(-3px); border-color: #c9d8e9; box-shadow: 0 14px 30px rgba(35,47,37,.08); }
     .performance-card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    .performance-business { overflow: hidden; color: #34445c; font: 700 15px/1.3 var(--display); letter-spacing: -.025em; text-overflow: ellipsis; white-space: nowrap; }
-    .performance-business-meta { margin: 4px 0 0; color: #7a8492; font-size: 9px; }
-    .performance-metric { padding-top: 15px; margin-top: 15px; border-top: 1px solid #e9eee9; }
-    .performance-metric-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
-    .performance-metric-heading h4 { margin: 0; color: #263248; font: 700 14px/1.2 var(--display); letter-spacing: -.02em; }
-    .performance-growth { flex: 0 0 auto; display: inline-flex; align-items: center; padding: 5px 8px; border: 1px solid #dceee0; border-radius: 999px; background: #eaf5ed; color: #287344; font: 800 10px/1 var(--display); }
-    .performance-periods { display: grid; gap: 9px; }
+    .performance-business { overflow: hidden; color: #34445c; font: 700 16px/1.3 var(--display); letter-spacing: -.025em; text-overflow: ellipsis; white-space: nowrap; }
+    .performance-business-meta { margin: 5px 0 0; color: #7a8492; font-size: 10px; }
+    .performance-metric { padding-top: 18px; margin-top: 18px; border-top: 1px solid #e9eee9; }
+    .performance-metric-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .performance-metric-heading h4 { margin: 0; color: #263248; font: 700 15px/1.2 var(--display); letter-spacing: -.02em; }
+    .performance-growth { flex: 0 0 auto; display: inline-flex; align-items: center; padding: 6px 9px; border: 1px solid #dceee0; border-radius: 999px; background: #eaf5ed; color: #287344; font: 800 11px/1 var(--display); }
+    .performance-periods { display: grid; gap: 11px; }
     .performance-period { display: grid; grid-template-columns: 90px minmax(0, 1fr) 44px; align-items: center; gap: 9px; }
-    .performance-period-label { display: flex; flex-direction: column; gap: 2px; color: #34445c; font-size: 9px; font-weight: 700; line-height: 1.2; }
-    .performance-period-label small { color: #89919d; font-size: 8px; font-weight: 500; }
-    .performance-bar-track { height: 8px; overflow: hidden; border-radius: 999px; background: #edf0f4; }
+    .performance-period-label { display: flex; flex-direction: column; gap: 3px; color: #34445c; font-size: 10px; font-weight: 700; line-height: 1.2; }
+    .performance-period-label small { color: #89919d; font-size: 9px; font-weight: 500; }
+    .performance-bar-track { height: 9px; overflow: hidden; border-radius: 999px; background: #edf0f4; }
     .performance-bar { display: block; width: var(--bar-width); height: 100%; border-radius: inherit; background: #aebbd0; animation: performance-bar-grow .75s cubic-bezier(.2,.8,.2,1) both; }
     .performance-period--after .performance-bar { background: #4b9660; animation-delay: .12s; }
     @keyframes performance-bar-grow { from { width: 0; } to { width: var(--bar-width); } }
-    .performance-period-value { color: #34445c; font: 700 11px/1 var(--display); text-align: right; }
-    .performance-card-note { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid #edf0f4; color: #7a8290; font-size: 9px; line-height: 1.5; }
+    .performance-period-value { color: #34445c; font: 700 12px/1 var(--display); text-align: right; }
+    .performance-card-note { margin: 17px 0 0; padding-top: 12px; border-top: 1px solid #edf0f4; color: #7a8290; font-size: 10px; line-height: 1.5; }
     .performance-disclaimer { margin: 12px 0 0; color: #778092; font-size: 9px; line-height: 1.55; }
     @media (min-width: 701px) {
       .service-grid { gap: 20px; }
@@ -415,7 +415,7 @@
 
     /* Process */
     .process { position: relative; margin-top: 0; padding: 0 0 40px; background: var(--white); }
-    .process > .wrap { padding: 68px 48px 78px; border: 1px solid rgba(49,95,159,.14); border-bottom: 0; border-radius: 24px 24px 0 0; background: var(--white); }
+    .process > .wrap { padding: 68px 48px 78px; border: 1px solid rgba(49,95,159,.14); border-radius: 24px; background: var(--white); }
     .process-head { display: block; }
     .process-head .section-heading { max-width: 810px; margin: 0 0 48px; }
     .process-head .section-heading h2 { max-width: 760px; margin-top: 16px; font-size: clamp(39px, 5vw, 60px); }
@@ -576,13 +576,20 @@
       .hero-copy .text-link { color: var(--ink); }
       .hero-copy .text-link svg { color: var(--blue); }
       .opportunity, .services, .projects, .contact { margin: 12px; padding: 56px 0; border-radius: 24px; }
-      .seo-demos { margin: 8px 12px; padding: 6px 0 38px; border-radius: 24px; }
+      .seo-demos { margin: 8px 12px; padding: 6px 0 8px; border-radius: 24px; }
       .seo-demos > .wrap { width: 100%; }
-      .opportunity { background: linear-gradient(145deg, #eaf0fa 0%, #f0f3f8 65%, #f5f1e9 100%); }
+      .opportunity { padding-top: 30px; background: linear-gradient(145deg, #eaf0fa 0%, #f0f3f8 65%, #f5f1e9 100%); }
+      .maps-visibility { margin: 12px; padding: 44px 0; border-radius: 24px; }
+      .maps-visibility-grid { grid-template-columns: 1fr; gap: 27px; }
+      .maps-visibility-copy h2 { font-size: clamp(36px, 9vw, 45px); }
+      .maps-visibility-list { padding: 4px 18px; }
+      .maps-visibility-item { gap: 12px; padding: 19px 0; }
+      .maps-visibility-item h3 { font-size: 15px; }
+      .maps-visibility-item p { font-size: 12px; }
       .services { background: radial-gradient(ellipse at 90% 15%, rgba(166,198,177,.18), transparent 30%), linear-gradient(145deg, #f1f5fc 0%, #f8f6f0 100%); }
-      .projects { margin-bottom: 0; padding-bottom: 48px; border-radius: 24px 24px 0 0; }
-      .process { margin: 0 12px 12px; padding: 0; border-radius: 0 0 24px 24px; background: var(--white); }
-      .process > .wrap { width: 100%; padding: 38px 18px 42px; border-radius: 0 0 24px 24px; }
+      .projects { margin-bottom: 12px; padding-bottom: 48px; border-radius: 24px; }
+      .process { margin: 12px; padding: 0; border-radius: 24px; background: var(--white); }
+      .process > .wrap { width: 100%; padding: 38px 18px 42px; border: 1px solid rgba(49,95,159,.14); border-radius: 24px; }
       .opportunity-grid { grid-template-columns: 1fr; gap: 22px; }
       .opportunity-intro { max-width: 550px; padding: 0 0 0 17px; }
       .opportunity-cards { margin-top: 32px; }
@@ -592,19 +599,13 @@
       .opportunity-card h3 { font-size: 16px; }
       .opportunity-card > p { grid-column: 2; margin-top: 6px; font-size: 12px; }
       .opportunity-outro { align-items: flex-start; flex-direction: column; gap: 12px; margin-top: 14px; padding: 18px 20px; }
-      .about { margin: 12px; padding: 54px 0; border-radius: 24px; }
-      .about-grid { grid-template-columns: 1fr; gap: 30px; }
-      .about-image, .about-image img { min-height: 300px; }
-      .about-image { height: 300px; border-radius: 14px; }
-      .about-points { grid-template-columns: 1fr; gap: 8px; }
-      .about-point { min-height: 0; }
       .service-grid { grid-auto-columns: 88%; grid-auto-flow: column; grid-template-columns: none; gap: 12px; margin: 0 -16px; padding: 2px 16px 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-inline: contain; }
       .service-grid::-webkit-scrollbar { display: none; }
       .service-card { padding: 22px 20px; border-radius: 16px; scroll-snap-align: center; }
       .local-rank-demo { margin: 10px 0 30px; padding: 0; border-radius: 0; }
       .local-rank-heading { display: block; }
       .local-rank-heading h3 { margin-top: 11px; font-size: clamp(22px, 6vw, 29px); }
-      .local-rank-tools { align-items: flex-start; margin-top: 13px; }
+      .local-rank-tools { width: 100%; align-items: center; flex-direction: row-reverse; justify-content: space-between; margin-top: 13px; }
       .rank-average-summary { justify-items: start; padding: 9px 11px; }
       .local-rank-help { margin-top: 0; }
       .rank-map-stage { aspect-ratio: 1.35; min-height: 300px; max-height: none; margin-top: 16px; border-radius: 10px; }
@@ -637,8 +638,20 @@
       .performance-heading { align-items: flex-start; flex-direction: column; gap: 7px; margin-bottom: 13px; }
       .performance-heading h3 { font-size: clamp(21px, 5.5vw, 26px); }
       .performance-grid { grid-template-columns: 1fr; gap: 10px; }
-      .performance-card { padding: 18px 17px 16px; border-radius: 13px; }
+      .performance-card { padding: 25px 19px 23px; border-radius: 13px; }
+      .performance-business { overflow: visible; font-size: 18px; white-space: normal; }
+      .performance-business-meta { margin-top: 6px; font-size: 11px; }
+      .performance-metric { padding-top: 20px; margin-top: 20px; }
+      .performance-metric-heading { margin-bottom: 14px; }
+      .performance-metric-heading h4 { font-size: 16px; }
+      .performance-growth { padding: 7px 10px; font-size: 12px; }
+      .performance-periods { gap: 13px; }
       .performance-period { grid-template-columns: 82px minmax(0, 1fr) 40px; gap: 7px; }
+      .performance-period-label { font-size: 11px; }
+      .performance-period-label small { font-size: 10px; }
+      .performance-bar-track { height: 10px; }
+      .performance-period-value { font-size: 13px; }
+      .performance-card-note { margin-top: 20px; padding-top: 14px; font-size: 11px; }
       .services-cta { align-items: flex-start; flex-direction: column; padding: 20px; }
       .pricing-grid { grid-template-columns: 1fr; gap: 8px; }
       .projects-head { align-items: end; }
@@ -698,6 +711,16 @@
       .mobile-tab:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
     }
     @media (max-width: 430px) {
+      .local-rank-tools { align-items: center; flex-direction: row-reverse; gap: 6px; justify-content: space-between; }
+      .rank-average-summary { min-width: 0; flex: 1 1 0; padding: 8px; }
+      .rank-average-label { font-size: 9px; }
+      .rank-average-results { gap: 4px; }
+      .rank-average-result { gap: 3px; }
+      .rank-average-period { font-size: 7px; }
+      .rank-average-score { min-width: 27px; padding: 5px 3px; font-size: 14px; }
+      .rank-average-arrow { width: 14px; height: 14px; }
+      .local-rank-help { gap: 5px; padding: 8px; font-size: 9px; }
+      .local-rank-help svg { width: 13px; height: 13px; }
       .stat-row { gap: 12px; }
       .stat-number { font-size: 28px; }
       .opportunity .section-heading h2 { font-size: 39px; }
@@ -722,6 +745,7 @@
       .website-preview-phone { width: 52px; height: 110px; flex-basis: 52px; }
     }
     @media (max-width: 360px) {
+      .local-rank-demo { width: calc(100% + 40px); margin-left: -20px; }
       .local-search-rating { gap: 3px; font-size: 10px; }
       .local-search-rating::after { font-size: 12px; }
       .ranking-phone-demo { padding: 23px 10px 18px; }
@@ -751,7 +775,6 @@
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
       <ul class="nav-links" id="nav-links">
         <li><a href="#oportunidad">The opportunity</a></li>
-        <li><a href="#sobre-mi">About</a></li>
         <li><a href="#soluciones">Our solution</a></li>
         <li><a href="#proyectos">Selected projects</a></li>
         <li><a href="#proceso">How it works</a></li>
@@ -786,77 +809,18 @@
       <div class="seo-demo-slot wrap"></div>
     </section>
 
-    <section class="opportunity" id="oportunidad">
+    <section class="process" id="proceso">
       <div class="wrap">
-        <div class="opportunity-grid">
+        <div class="process-head">
           <div class="section-heading reveal">
-            <span class="eyebrow">The opportunity</span>
-            <h2>People nearby are already searching <span class="serif">for businesses like yours.</span></h2>
-          </div>
-          <div class="opportunity-intro reveal">
-            <p>When people search locally, your Google profile and website help them decide who to contact.</p>
-            <p>We’ll help you spot what may be getting in the way, and what is worth improving first.</p>
+            <span class="eyebrow">How it works</span>
+            <h2>Start with a free audit. <span class="serif">Then decide what makes sense.</span></h2>
           </div>
         </div>
-        <div class="opportunity-cards">
-          <article class="opportunity-card opportunity-card--one reveal">
-            <span class="opportunity-number">01</span>
-            <h3>Competitors appear first</h3>
-            <p>Other businesses show up more prominently in local search results for the services you offer.</p>
-          </article>
-          <article class="opportunity-card opportunity-card--two reveal">
-            <span class="opportunity-number">02</span>
-            <h3>An incomplete Google profile</h3>
-            <p>Your Google Business Profile is missing details, out of date or poorly maintained.</p>
-          </article>
-          <article class="opportunity-card opportunity-card--three reveal">
-            <span class="opportunity-number">03</span>
-            <h3>Hard to find the right information</h3>
-            <p>Customers cannot easily see your services, areas covered or how to contact you.</p>
-          </article>
-          <article class="opportunity-card opportunity-card--four reveal">
-            <span class="opportunity-number">04</span>
-            <h3>A website that doesn't convert</h3>
-            <p>Visitors arrive but don't get in touch, because the next step isn't clear.</p>
-          </article>
-          <article class="opportunity-card opportunity-card--five reveal">
-            <span class="opportunity-number">05</span>
-            <h3>No clear priorities</h3>
-            <p>It's hard to know which improvements will make the biggest difference.</p>
-          </article>
-        </div>
-        <div class="opportunity-outro reveal">
-          <p><strong>You don't have to fix everything at once.</strong> We'll start with what can make the biggest difference for your business today.</p>
-          <a class="text-link" href="#soluciones">Explore our solutions <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="about" id="sobre-mi">
-      <div class="wrap about-grid">
-        <div class="about-image reveal">
-          <img src="img/hero.png" alt="A local digital marketing and web design workspace" loading="lazy">
-          <span class="about-image-label">Local, practical and personal</span>
-        </div>
-        <div class="about-copy reveal">
-          <span class="eyebrow">About FA DIGITAL</span>
-          <h2>Clear digital support for <span class="serif">local businesses.</span></h2>
-          <p>FA DIGITAL helps Shropshire businesses become easier to find, understand and contact. You get straightforward advice, practical priorities and a website or local SEO plan shaped around your real goals.</p>
-          <div class="about-points">
-            <div class="about-point">
-              <strong>Practical by design</strong>
-              <span>We focus on useful improvements, not unnecessary complexity.</span>
-            </div>
-            <div class="about-point">
-              <strong>Clear communication</strong>
-              <span>You always know what we are working on and what happens next.</span>
-            </div>
-            <div class="about-point">
-              <strong>Built around you</strong>
-              <span>Every recommendation reflects your location, services and customers.</span>
-            </div>
-          </div>
-          <a class="button" href="#contacto">Discuss your business <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="process-grid">
+          <article class="process-step reveal"><span class="step-number">01</span><h3>Free audit</h3><p>We review your current Google presence and identify practical opportunities for improvement.</p></article>
+          <article class="process-step reveal"><span class="step-number">02</span><h3>Your action plan</h3><p>We explain the priorities, recommend the right scope of work and agree on the next steps.</p></article>
+          <article class="process-step reveal"><span class="step-number">03</span><h3>Ongoing optimisation</h3><p>We implement the agreed work, review the available performance data and refine the strategy over time.</p></article>
         </div>
       </div>
     </section>
@@ -1136,51 +1100,6 @@
                 </div>
                 <p class="performance-card-note">Calls from Google Business Profile · Clicks from website analytics.</p>
               </article>
-              <article class="performance-card" aria-label="Illustrative performance example for Groundcare">
-                <div class="performance-card-top">
-                  <div>
-                    <span class="performance-business">Groundcare</span>
-                    <p class="performance-business-meta">30-day performance overview</p>
-                  </div>
-                </div>
-                <div class="performance-metric" role="group" aria-label="Calls comparison">
-                  <div class="performance-metric-heading">
-                    <h4>Calls</h4>
-                    <span class="performance-growth">+50%</span>
-                  </div>
-                  <div class="performance-periods">
-                    <div class="performance-period">
-                      <span class="performance-period-label"><strong>Before</strong><small>Previous 30 days</small></span>
-                      <span class="performance-bar-track" aria-hidden="true"><span class="performance-bar" style="--bar-width:67%"></span></span>
-                      <span class="performance-period-value">24</span>
-                    </div>
-                    <div class="performance-period performance-period--after">
-                      <span class="performance-period-label"><strong>After</strong><small>Latest 30 days</small></span>
-                      <span class="performance-bar-track" aria-hidden="true"><span class="performance-bar" style="--bar-width:100%"></span></span>
-                      <span class="performance-period-value">36</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="performance-metric" role="group" aria-label="Website clicks comparison">
-                  <div class="performance-metric-heading">
-                    <h4>Website clicks</h4>
-                    <span class="performance-growth">+50%</span>
-                  </div>
-                  <div class="performance-periods">
-                    <div class="performance-period">
-                      <span class="performance-period-label"><strong>Before</strong><small>Previous 30 days</small></span>
-                      <span class="performance-bar-track" aria-hidden="true"><span class="performance-bar" style="--bar-width:67%"></span></span>
-                      <span class="performance-period-value">90</span>
-                    </div>
-                    <div class="performance-period performance-period--after">
-                      <span class="performance-period-label"><strong>After</strong><small>Latest 30 days</small></span>
-                      <span class="performance-bar-track" aria-hidden="true"><span class="performance-bar" style="--bar-width:100%"></span></span>
-                      <span class="performance-period-value">135</span>
-                    </div>
-                  </div>
-                </div>
-                <p class="performance-card-note">Calls from Google Business Profile · Clicks from website analytics.</p>
-              </article>
             </div>
             <p class="performance-disclaimer">Illustrative figures only, not client results. Actual performance varies and should be measured using verified profile and website analytics.</p>
           </section>
@@ -1381,22 +1300,6 @@
       </div>
     </section>
 
-    <section class="process" id="proceso">
-      <div class="wrap">
-        <div class="process-head">
-          <div class="section-heading reveal">
-            <span class="eyebrow">How it works</span>
-            <h2>Start with a free audit. <span class="serif">Then decide what makes sense.</span></h2>
-          </div>
-        </div>
-        <div class="process-grid">
-          <article class="process-step reveal"><span class="step-number">01</span><h3>Free audit</h3><p>We review your current Google presence and identify practical opportunities for improvement.</p></article>
-          <article class="process-step reveal"><span class="step-number">02</span><h3>Your action plan</h3><p>We explain the priorities, recommend the right scope of work and agree on the next steps.</p></article>
-          <article class="process-step reveal"><span class="step-number">03</span><h3>Ongoing optimisation</h3><p>We implement the agreed work, review the available performance data and refine the strategy over time.</p></article>
-        </div>
-      </div>
-    </section>
-
     <section class="contact" id="contacto">
       <div class="contact-grid wrap">
         <div class="contact-copy reveal">
@@ -1455,6 +1358,94 @@
         </div>
       </div>
     </section>
+    <section class="opportunity" id="oportunidad">
+      <div class="wrap">
+        <div class="opportunity-grid">
+          <div class="section-heading reveal">
+            <span class="eyebrow">The opportunity</span>
+            <h2>People nearby are already searching <span class="serif">for businesses like yours.</span></h2>
+          </div>
+          <div class="opportunity-intro reveal">
+            <p>When people search locally, your Google profile and website help them decide who to contact.</p>
+            <p>We’ll help you spot what may be getting in the way, and what is worth improving first.</p>
+          </div>
+        </div>
+        <div class="opportunity-cards">
+          <article class="opportunity-card opportunity-card--one reveal">
+            <span class="opportunity-number">01</span>
+            <h3>Competitors appear first</h3>
+            <p>Other businesses show up more prominently in local search results for the services you offer.</p>
+          </article>
+          <article class="opportunity-card opportunity-card--two reveal">
+            <span class="opportunity-number">02</span>
+            <h3>An incomplete Google profile</h3>
+            <p>Your Google Business Profile is missing details, out of date or poorly maintained.</p>
+          </article>
+          <article class="opportunity-card opportunity-card--three reveal">
+            <span class="opportunity-number">03</span>
+            <h3>Hard to find the right information</h3>
+            <p>Customers cannot easily see your services, areas covered or how to contact you.</p>
+          </article>
+          <article class="opportunity-card opportunity-card--four reveal">
+            <span class="opportunity-number">04</span>
+            <h3>A website that doesn't convert</h3>
+            <p>Visitors arrive but don't get in touch, because the next step isn't clear.</p>
+          </article>
+          <article class="opportunity-card opportunity-card--five reveal">
+            <span class="opportunity-number">05</span>
+            <h3>No clear priorities</h3>
+            <p>It's hard to know which improvements will make the biggest difference.</p>
+          </article>
+        </div>
+        <div class="opportunity-outro reveal">
+          <p><strong>You don't have to fix everything at once.</strong> We'll start with what can make the biggest difference for your business today.</p>
+          <a class="text-link" href="#soluciones">Explore our solutions <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="maps-visibility" id="google-maps" aria-labelledby="maps-visibility-title">
+      <div class="wrap maps-visibility-grid">
+        <div class="maps-visibility-copy">
+          <span class="eyebrow">Google Maps visibility</span>
+          <h2 id="maps-visibility-title">Why isn't your business showing <span class="serif">on Google Maps?</span></h2>
+          <p>There isn't one switch that puts a business at the top. Your visibility can depend on your profile, what customers search for and where they are searching from.</p>
+          <a class="button" href="#contacto">Get a free visibility audit <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="maps-visibility-note">Local results vary by search and location. No specific Google Maps position can be guaranteed.</p>
+        </div>
+        <ol class="maps-visibility-list" aria-label="Common reasons a business may not appear on Google Maps">
+          <li class="maps-visibility-item">
+            <span class="maps-visibility-number" aria-hidden="true">01</span>
+            <div>
+              <h3>Your profile is unverified or incomplete</h3>
+              <p>Missing details or unfinished verification can make it harder for Google and customers to understand your business.</p>
+            </div>
+          </li>
+          <li class="maps-visibility-item">
+            <span class="maps-visibility-number" aria-hidden="true">02</span>
+            <div>
+              <h3>Your category doesn't match the search</h3>
+              <p>Your primary category, services and business information should clearly reflect what you offer.</p>
+            </div>
+          </li>
+          <li class="maps-visibility-item">
+            <span class="maps-visibility-number" aria-hidden="true">03</span>
+            <div>
+              <h3>Distance changes the results</h3>
+              <p>Google Maps results can differ depending on where the person searching is located.</p>
+            </div>
+          </li>
+          <li class="maps-visibility-item">
+            <span class="maps-visibility-number" aria-hidden="true">04</span>
+            <div>
+              <h3>Your local presence needs strengthening</h3>
+              <p>Consistent business details, a helpful website and genuine customer reviews can support trust and visibility.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <section class="faq-contact">
       <div class="faq-cta wrap reveal">
         <div class="faq-cta-copy">
@@ -1487,7 +1478,6 @@
         <nav class="footer-column" aria-label="Footer navigation">
           <h2>Explore</h2>
           <ul class="footer-links">
-            <li><a href="#sobre-mi">About</a></li>
             <li><a href="#soluciones">Our solution</a></li>
             <li><a href="#proyectos">Selected projects</a></li>
             <li><a href="#proceso">How it works</a></li>
