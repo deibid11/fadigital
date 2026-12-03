@@ -327,6 +327,20 @@
     .pricing-card h3 { margin: 0 0 6px; font: 600 17px/1.3 var(--display); letter-spacing: -.03em; }
     .pricing-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.55; }
     .pricing-card strong { color: var(--ink); font-weight: 600; }
+    .seo-plan { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 36px; margin-top: 20px; padding: clamp(24px, 4vw, 40px); overflow: hidden; border: 1px solid rgba(255,255,255,.14); border-radius: 16px; background: radial-gradient(ellipse at 12% 0%, rgba(86,132,195,.4), transparent 48%), linear-gradient(125deg, #1e2d46, #315f9f); color: #fffefa; box-shadow: 0 16px 38px rgba(30,45,70,.18); }
+    .seo-plan-copy { min-width: 0; }
+    .seo-plan-label { display: inline-flex; align-items: center; min-height: 26px; padding: 0 10px; border: 1px solid rgba(220,233,250,.28); border-radius: 999px; background: rgba(255,255,255,.08); color: #dce9fa; font-size: 9px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
+    .seo-plan h3 { margin: 14px 0 7px; color: #fffefa; font: 600 clamp(23px, 3vw, 31px)/1.15 var(--display); letter-spacing: -.045em; }
+    .seo-plan-intro { margin: 0; color: rgba(255,254,250,.76); font-size: 12px; line-height: 1.6; }
+    .seo-plan-features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 22px; margin: 22px 0 0; padding: 0; list-style: none; }
+    .seo-plan-features li { display: flex; align-items: flex-start; gap: 9px; color: #f5f8fd; font-size: 12px; font-weight: 500; line-height: 1.5; }
+    .seo-plan-features svg { width: 17px; height: 17px; flex: 0 0 17px; margin-top: 1px; color: #bad5f7; }
+    .seo-plan-offer { min-width: 190px; display: flex; flex-direction: column; align-items: flex-start; padding: 23px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px; background: rgba(255,255,255,.1); box-shadow: inset 0 1px rgba(255,255,255,.1); }
+    .seo-plan-price { color: #fffefa; font: 800 clamp(35px, 4.5vw, 48px)/1 var(--display); letter-spacing: -.06em; white-space: nowrap; }
+    .seo-plan-period { margin-top: 7px; color: rgba(255,254,250,.75); font-size: 11px; }
+    .seo-plan-currency { margin-top: 3px; color: rgba(255,254,250,.58); font-size: 9px; }
+    .seo-plan-offer .button { min-height: 44px; margin-top: 19px; padding-inline: 16px; border-color: #fffefa; background: #fffefa; color: var(--blue-dark); font-size: 11px; }
+    .seo-plan-offer .button:hover { border-color: #dce9fa; background: #dce9fa; }
     .website-preview-demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .95fr); align-items: center; gap: 30px; margin: 18px 0 24px; padding: 24px 28px; border: 1px solid #e1e6ed; border-radius: 12px; background: var(--white); }
     .website-preview-copy h3 { margin: 13px 0 7px; font: 600 clamp(21px, 2.5vw, 28px)/1.16 var(--display); letter-spacing: -.045em; }
     .website-preview-copy p { max-width: 430px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
@@ -694,6 +708,10 @@
       .performance-card-note { margin-top: 20px; padding-top: 14px; font-size: 11px; }
       .services-cta { align-items: flex-start; flex-direction: column; padding: 20px; }
       .pricing-grid { grid-template-columns: 1fr; gap: 8px; }
+      .seo-plan { grid-template-columns: 1fr; gap: 22px; margin-top: 14px; padding: 24px 20px; border-radius: 14px; }
+      .seo-plan-features { grid-template-columns: 1fr; gap: 11px; margin-top: 18px; }
+      .seo-plan-offer { min-width: 0; width: 100%; padding: 19px; }
+      .seo-plan-offer .button { width: 100%; }
       .projects-head { align-items: end; }
       .projects-head .section-heading { margin-bottom: 0; }
       .project-track { grid-auto-columns: 84%; gap: 12px; margin-inline: 0; padding-inline: 8%; scroll-padding-inline: 8%; }
@@ -1289,6 +1307,25 @@
             <p><strong>Integrated proposal</strong> for businesses that need both visibility and conversions.</p>
           </article>
         </div>
+        <section class="seo-plan reveal" aria-labelledby="seo-plan-title">
+          <div class="seo-plan-copy">
+            <span class="seo-plan-label">Monthly Local SEO plan</span>
+            <h3 id="seo-plan-title">What's included</h3>
+            <p class="seo-plan-intro">Consistent support to manage your Google profile and track local visibility.</p>
+            <ul class="seo-plan-features">
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Profile management and optimisation</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>A monthly ranking grid</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>4 posts per month</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly report</li>
+            </ul>
+          </div>
+          <div class="seo-plan-offer">
+            <span class="seo-plan-price">$165</span>
+            <span class="seo-plan-period">per month</span>
+            <span class="seo-plan-currency">USD</span>
+            <a class="button" href="#contacto">Ask about this plan <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </section>
         <section class="website-preview-demo reveal" aria-labelledby="website-preview-title">
           <div class="website-preview-copy">
             <span class="eyebrow">Website design · responsive</span>
