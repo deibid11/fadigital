@@ -471,6 +471,26 @@
     .form-footer .button { min-height: 47px; flex-shrink: 0; font-size: 11px; cursor: pointer; }
     .form-status { min-height: 18px; margin: 13px 0 0; color: var(--blue); font-size: 11px; }
     .form-status:empty { display: none; }
+    .contact-quick-cta { margin-top: 30px; }
+    .contact-dialog { width: min(480px, calc(100% - 32px)); max-height: calc(100dvh - 32px); padding: 0; overflow: auto; border: 0; border-radius: 14px; background: var(--white); color: var(--ink); box-shadow: 0 24px 80px rgba(9,20,36,.28); }
+    .contact-dialog::backdrop { background: rgba(17,31,52,.68); backdrop-filter: blur(4px); }
+    .contact-dialog-content { padding: clamp(24px, 5vw, 36px); }
+    .contact-dialog-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
+    .contact-dialog-header h2 { margin: 14px 0 8px; font: 600 clamp(25px, 5vw, 33px)/1.12 var(--display); letter-spacing: -.045em; }
+    .contact-dialog-header p { max-width: 360px; margin: 0; color: #68768b; font-size: 13px; line-height: 1.65; }
+    .contact-dialog-close { width: 36px; height: 36px; flex: 0 0 36px; display: grid; place-items: center; padding: 0; border: 1px solid #e2e7ef; border-radius: 50%; background: transparent; color: #536178; cursor: pointer; }
+    .contact-dialog-close:hover { background: #edf3fb; color: var(--blue-dark); }
+    .contact-dialog-close svg { width: 16px; height: 16px; }
+    .contact-dialog-form { padding: 0; border-radius: 0; background: transparent; box-shadow: none; }
+    .contact-dialog-form .field { margin-bottom: 14px; }
+    .contact-dialog-form .field input { height: 48px; font-size: 14px; }
+    .contact-dialog-submit { width: 100%; margin-top: 4px; cursor: pointer; }
+    .contact-dialog-privacy { margin: 14px 0 0; color: #81847b; font-size: 10px; line-height: 1.6; }
+    .contact-dialog-privacy a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+    .whatsapp-float { position: fixed; z-index: 40; right: 24px; bottom: 24px; width: 58px; height: 58px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; background: #25d366; color: #fff; box-shadow: 0 8px 24px rgba(10,38,22,.24); transition: transform .2s, box-shadow .2s; }
+    .whatsapp-float:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(10,38,22,.3); }
+    .whatsapp-float:focus-visible, .contact-dialog-close:focus-visible { outline: 3px solid #8ab2ea; outline-offset: 3px; }
+    .whatsapp-float svg { width: 29px; height: 29px; }
 
     /* FAQ */
     .faq { padding: 96px 0 104px; background: var(--navy); color: #f7f6f0; }
@@ -686,6 +706,8 @@
       .carousel-button { width: 40px; height: 40px; border: 1px solid rgba(186,213,247,.72); background: var(--navy); color: white; box-shadow: 0 4px 14px rgba(8,18,34,.28); }
       .carousel-button svg { width: 18px; height: 18px; }
       .carousel-dots { margin-top: 15px; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+      .form-footer { align-items: flex-start; flex-direction: column; }
       .process-head .section-heading { margin-bottom: 35px; }
       .process-grid { grid-template-columns: 1fr; gap: 0; padding-left: 1px; }
       .process-grid::before { top: 19px; right: auto; bottom: 19px; left: 19px; width: 1px; height: auto; }
@@ -727,6 +749,8 @@
         line-height: 1.15; transition: background .2s, color .2s;
       }
       .mobile-tab svg { width: 19px; height: 19px; }
+      .whatsapp-float { right: 17px; bottom: calc(84px + env(safe-area-inset-bottom)); width: 54px; height: 54px; }
+      .whatsapp-float svg { width: 27px; height: 27px; }
       .mobile-tab[aria-current="page"] { background: #eaf1fb; color: var(--blue); }
       .mobile-tab:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
     }
@@ -750,8 +774,6 @@
       .project-image { height: 390px; }
       .carousel-controls { top: 172.5px; }
       .carousel-button { width: 38px; height: 38px; }
-      .form-row { grid-template-columns: 1fr; gap: 0; }
-      .form-footer { align-items: flex-start; flex-direction: column; }
       .footer-bottom { align-items: flex-start; flex-direction: column; }
     }
     @media (max-width: 700px) {
@@ -1161,14 +1183,14 @@
               <article class="performance-card" aria-label="Illustrative performance example for Shrewsbury Coffee House">
                 <div class="performance-card-top">
                   <div>
-                    <span class="performance-business">Shrewsbury Coffee House</span>
-                    <p class="performance-business-meta">30-day performance overview</p>
+                    <span class="performance-business">CS PAVING AND BUILDING</span>
+                    <p class="performance-business-meta">We created a website and google profile</p>
                   </div>
                 </div>
                 <div class="performance-metric" role="group" aria-label="Calls comparison">
                   <div class="performance-metric-heading">
                     <h4>Calls</h4>
-                    <span class="performance-growth">+42%</span>
+                    <span class="performance-growth">+16 (+42%)</span>
                   </div>
                   <div class="performance-periods">
                     <div class="performance-period">
@@ -1186,7 +1208,7 @@
                 <div class="performance-metric" role="group" aria-label="Website clicks comparison">
                   <div class="performance-metric-heading">
                     <h4>Website clicks</h4>
-                    <span class="performance-growth">+67%</span>
+                    <span class="performance-growth">+80 (+67%)</span>
                   </div>
                   <div class="performance-periods">
                     <div class="performance-period">
@@ -1410,6 +1432,9 @@
           <h2>Ready to strengthen <span class="serif">your local visibility?</span></h2>
           <p>Tell us about your business. We'll take a look at your current online presence and identify opportunities worth exploring.</p>
           <a class="contact-detail" href="mailto:hello@fadigitalmarketing.co.uk"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>hello@fadigitalmarketing.co.uk</a>
+          <div class="contact-quick-cta">
+            <button class="button" type="button" data-contact-dialog-trigger>Send a quick enquiry <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
         </div>
         <form class="contact-form reveal" id="contact-form">
           <div class="form-row">
@@ -1433,6 +1458,25 @@
         </form>
       </div>
     </section>
+    <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title" aria-describedby="contact-dialog-description">
+      <div class="contact-dialog-content">
+        <div class="contact-dialog-header">
+          <div>
+            <span class="eyebrow">Quick enquiry</span>
+            <h2 id="contact-dialog-title">Let’s get started.</h2>
+            <p id="contact-dialog-description">Share your email and phone number. We’ll follow up by email with a few questions about your business.</p>
+          </div>
+          <button class="contact-dialog-close" type="button" data-close-contact-dialog aria-label="Close enquiry form"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        </div>
+        <form class="contact-dialog-form" id="quick-contact-form">
+          <div class="field"><label for="quick-email">Email address</label><input id="quick-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="quick-phone">Phone number</label><input id="quick-phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <button class="button contact-dialog-submit" type="submit">Continue by email <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <p class="form-status" id="quick-form-status" role="status" aria-live="polite"></p>
+          <p class="contact-dialog-privacy">We’ll only use your details to respond to your enquiry. See our <a href="https://www.fadigitalmarketing.co.uk/privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</p>
+        </form>
+      </div>
+    </dialog>
     <section class="faq" id="faq">
       <div class="faq-wrap wrap">
         <span class="eyebrow">Frequently asked questions</span>
@@ -1551,7 +1595,7 @@
           <p class="footer-location">Local SEO · Shropshire</p>
           <div class="footer-socials" aria-label="Social media">
             <span class="footer-social-icon" role="img" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.6" cy="6.7" r="1" fill="currentColor"/></svg></span>
-            <span class="footer-social-icon" role="img" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.5c.3-.5.6-.5.9-.5l.7 1.7c.1.3-.1.5-.5.9.4.8 1.1 1.5 2 1.9.3-.4.6-.8.9-.7l1.6.8c.3.2.3.4.2.8-.2.8-1 1.3-1.8 1.2-2.4-.3-5.2-3-5.4-5.4 0-.3.1-.6.3-.7.3-.2.6-.1 1.1 0Z" fill="currentColor"/></svg></span>
+            <a class="footer-social-icon" href="https://wa.me/447919579318?text=Hello%20FA%20Digital%2C%20I%27d%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener noreferrer" aria-label="Message us on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.5c.3-.5.6-.5.9-.5l.7 1.7c.1.3-.1.5-.5.9.4.8 1.1 1.5 2 1.9.3-.4.6-.8.9-.7l1.6.8c.3.2.3.4.2.8-.2.8-1 1.3-1.8 1.2-2.4-.3-5.2-3-5.4-5.4 0-.3.1-.6.3-.7.3-.2.6-.1 1.1 0Z" fill="currentColor"/></svg></a>
           </div>
         </div>
       </div>
@@ -1562,6 +1606,7 @@
     </div>
   </footer>
 
+  <a class="whatsapp-float" href="https://wa.me/447919579318?text=Hello%20FA%20Digital%2C%20I%27d%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener noreferrer" aria-label="Message us on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8.5c.3-.5.6-.5.9-.5l.7 1.7c.1.3-.1.5-.5.9.4.8 1.1 1.5 2 1.9.3-.4.6-.8.9-.7l1.6.8c.3.2.3.4.2.8-.2.8-1 1.3-1.8 1.2-2.4-.3-5.2-3-5.4-5.4 0-.3.1-.6.3-.7.3-.2.6-.1 1.1 0Z" fill="currentColor"/></svg></a>
   <nav class="mobile-tabbar" aria-label="Quick navigation">
     <a class="mobile-tab" href="#inicio" aria-label="Home" aria-current="page">
       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3.5 10 8.5-7 8.5 7v9.5a1 1 0 0 1-1 1h-5.2v-6h-4.6v6H4.5a1 1 0 0 1-1-1V10Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1962,6 +2007,21 @@
     }, { threshold: 0.12 });
     document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
+    const contactDialog = document.querySelector("#contact-dialog");
+    document.querySelectorAll('a[href="#contacto"], [data-contact-dialog-trigger]').forEach((trigger) => {
+      trigger.addEventListener("click", (event) => {
+        event.preventDefault();
+        contactDialog.showModal();
+      });
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && contactDialog.open) contactDialog.close();
+    });
+    document.querySelector("[data-close-contact-dialog]").addEventListener("click", () => contactDialog.close());
+    contactDialog.addEventListener("click", (event) => {
+      if (event.target === contactDialog) contactDialog.close();
+    });
+
     document.querySelector("#contact-form").addEventListener("submit", (event) => {
       event.preventDefault();
       const form = event.currentTarget;
@@ -1971,6 +2031,18 @@
         `Full name: ${data.get("name")}\nBusiness name: ${data.get("business") || "Not provided"}\nBusiness website: ${data.get("website") || "Not provided"}\nEmail address: ${data.get("email")}\nPhone number: ${data.get("phone") || "Not provided"}\nService of interest: ${data.get("service")}\n\nMessage: ${data.get("message") || "Not provided"}`
       );
       document.querySelector("#form-status").textContent = "Opening your email app so you can send your request.";
+      window.location.href = `mailto:hello@fadigitalmarketing.co.uk?subject=${subject}&body=${body}`;
+    });
+
+    document.querySelector("#quick-contact-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const data = new FormData(form);
+      const subject = encodeURIComponent("New website enquiry");
+      const body = encodeURIComponent(
+        `Email address: ${data.get("email")}\nPhone number: ${data.get("phone")}\n\nPlease reply by email with the follow-up questions for this enquiry.`
+      );
+      document.querySelector("#quick-form-status").textContent = "Your email app will open with this message. Press Send to complete your enquiry.";
       window.location.href = `mailto:hello@fadigitalmarketing.co.uk?subject=${subject}&body=${body}`;
     });
   </script>
