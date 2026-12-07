@@ -159,7 +159,7 @@
     .maps-visibility-copy > p { max-width: 470px; margin: 0; color: var(--muted); line-height: 1.8; }
     .maps-visibility-copy .button { margin-top: 25px; }
     .maps-visibility-note { margin-top: 15px !important; color: #7a8290 !important; font-size: 11px; line-height: 1.6 !important; }
-    .maps-visibility-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 42px 0 0; padding: 0; list-style: none; }
+    .maps-visibility-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 42px 0 0; padding: 0; list-style: none; }
     .maps-visibility-card { min-height: 250px; padding: 25px 22px; }
     .maps-visibility-card h3 { margin: 22px 0 11px; font: 600 19px/1.3 var(--display); letter-spacing: -.035em; }
     .maps-visibility-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
@@ -284,7 +284,9 @@
     .performance-card { min-width: 0; padding: 28px 28px 24px; border: 1px solid #e2e8f1; border-radius: 15px; background: linear-gradient(145deg, #fffefa 55%, #f7faf7); color: var(--ink); box-shadow: 0 10px 28px rgba(35,47,37,.055); transition: transform .25s, border-color .25s, box-shadow .25s; }
     .performance-card:hover { transform: translateY(-3px); border-color: #c9d8e9; box-shadow: 0 14px 30px rgba(35,47,37,.08); }
     .performance-card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    .performance-business { overflow: hidden; color: #34445c; font: 700 16px/1.3 var(--display); letter-spacing: -.025em; text-overflow: ellipsis; white-space: nowrap; }
+    .performance-card-top > div { min-width: 0; }
+    .performance-business { display: block; overflow: hidden; color: #34445c; font: 700 16px/1.3 var(--display); letter-spacing: -.025em; text-overflow: ellipsis; white-space: nowrap; }
+    .performance-business-logo { width: 60px; height: 60px; flex: 0 0 60px; border: 2px solid #fffefa; border-radius: 50%; background: #e9f0fa; box-shadow: 0 3px 10px rgba(35,47,37,.12); object-fit: cover; }
     .performance-business-meta { margin: 5px 0 0; color: #7a8492; font-size: 10px; }
     .performance-metric { padding-top: 18px; margin-top: 18px; border-top: 1px solid #e9eee9; }
     .performance-metric-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
@@ -300,6 +302,21 @@
     @keyframes performance-bar-grow { from { width: 0; } to { width: var(--bar-width); } }
     .performance-period-value { color: #34445c; font: 700 12px/1 var(--display); text-align: right; }
     .performance-card-note { margin: 17px 0 0; padding-top: 12px; border-top: 1px solid #edf0f4; color: #7a8290; font-size: 10px; line-height: 1.5; }
+    .performance-case-study { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); min-width: 0; overflow: hidden; border: 1px solid #e2e8f1; border-radius: 15px; background: var(--white); box-shadow: 0 10px 28px rgba(35,47,37,.055); }
+    .performance-case-study-image { position: relative; min-height: 300px; overflow: hidden; background: #dce4ef; }
+    .performance-case-study-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+    .performance-case-study-image span { position: absolute; bottom: 14px; left: 14px; padding: 7px 10px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; background: rgba(30,45,70,.82); color: #fffefa; font-size: 9px; font-weight: 700; letter-spacing: .04em; }
+    .performance-case-study-content { min-width: 0; padding: clamp(22px, 3vw, 34px); }
+    .performance-case-study-kicker { color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .performance-case-study-title { margin: 9px 0 5px; color: #34445c; font: 700 clamp(20px, 2.4vw, 27px)/1.15 var(--display); letter-spacing: -.04em; }
+    .performance-case-study-location { margin: 0; color: #7a8492; font-size: 11px; }
+    .performance-case-study-description { margin: 17px 0 19px; color: #596579; font-size: 12px; line-height: 1.7; }
+    .performance-case-study-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+    .performance-case-study-result { min-width: 0; padding: 13px; border: 1px solid #e5eaf2; border-radius: 9px; background: #f8fafc; }
+    .performance-case-study-result strong { display: block; color: #287344; font: 800 24px/1 var(--display); letter-spacing: -.04em; }
+    .performance-case-study-result span { display: block; margin-top: 7px; color: #34445c; font-size: 10px; font-weight: 700; }
+    .performance-case-study-result small { display: block; margin-top: 4px; color: #7a8492; font-size: 9px; line-height: 1.4; }
+    .performance-case-study-note { margin: 13px 0 0; color: #778092; font-size: 9px; line-height: 1.5; }
     .performance-disclaimer { margin: 12px 0 0; color: #778092; font-size: 9px; line-height: 1.55; }
     @media (min-width: 701px) {
       .service-grid { gap: 20px; }
@@ -334,7 +351,7 @@
     .seo-plan-offer { min-width: 190px; display: flex; flex-direction: column; align-items: flex-start; padding: 23px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px; background: rgba(255,255,255,.1); box-shadow: inset 0 1px rgba(255,255,255,.1); }
     .seo-plan-price-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
     .seo-plan-price { color: #fffefa; font: 800 clamp(35px, 4.5vw, 48px)/1 var(--display); letter-spacing: -.06em; white-space: nowrap; }
-    .seo-plan-tagline { color: #fffefa; font-size: clamp(8px, 2.8vw, 10px); font-weight: 800; letter-spacing: .08em; line-height: 1.25; text-align: right; }
+    .seo-plan-tagline { color: #fffefa; font: 800 clamp(12px, 1vw, 14px)/1.25 var(--display); letter-spacing: .08em; text-align: right; }
     .seo-plan-period { margin-top: 7px; color: rgba(255,254,250,.75); font-size: 11px; }
     .seo-plan-currency { margin-top: 3px; color: rgba(255,254,250,.58); font-size: 9px; }
     .seo-plan-offer .button { min-height: 44px; margin-top: 19px; padding-inline: 16px; border-color: #fffefa; background: #fffefa; color: var(--blue-dark); font-size: 11px; }
@@ -691,6 +708,12 @@
       .performance-card { padding: 25px 19px 23px; border-radius: 13px; }
       .performance-business { overflow: visible; font-size: 18px; white-space: normal; }
       .performance-business-meta { margin-top: 6px; font-size: 11px; }
+      .performance-case-study { grid-template-columns: 1fr; border-radius: 13px; }
+      .performance-case-study-image { min-height: 0; aspect-ratio: 16 / 9; }
+      .performance-case-study-image span { bottom: 11px; left: 11px; }
+      .performance-case-study-content { padding: 22px 19px; }
+      .performance-case-study-results { gap: 8px; }
+      .performance-case-study-result { padding: 11px; }
       .performance-metric { padding-top: 20px; margin-top: 20px; }
       .performance-metric-heading { margin-bottom: 14px; }
       .performance-metric-heading h4 { font-size: 16px; }
@@ -967,6 +990,7 @@
                 <span class="performance-business">CS PAVING AND BUILDING</span>
                 <p class="performance-business-meta">We created a website and google profile</p>
               </div>
+              <img class="performance-business-logo" src="img/logoCsPaving.jpg" alt="CS Paving and Building logo" width="60" height="60" loading="lazy">
             </div>
             <div class="performance-metric" role="group" aria-label="Calls comparison">
               <div class="performance-metric-heading">
@@ -1005,6 +1029,31 @@
               </div>
             </div>
             <p class="performance-card-note">Calls from Google Business Profile · Clicks from website analytics.</p>
+          </article>
+          <article class="performance-case-study" aria-label="Case study layout preview for C.S. Paving and Building">
+            <div class="performance-case-study-image">
+              <img src="img/hero.png" alt="Desktop website preview for C.S. Paving and Building" loading="lazy">
+              <span>Website design</span>
+            </div>
+            <div class="performance-case-study-content">
+              <span class="performance-case-study-kicker">Case study layout preview · sample figures</span>
+              <h4 class="performance-case-study-title">C.S. Paving and Building</h4>
+              <p class="performance-case-study-location">Paving &amp; building · Bridgnorth</p>
+              <p class="performance-case-study-description">A new mobile-first website and Google Business Profile optimisation, helping local customers find services and request a quote.</p>
+              <div class="performance-case-study-results" aria-label="Illustrative results">
+                <div class="performance-case-study-result">
+                  <strong>+42%</strong>
+                  <span>Calls from Google</span>
+                  <small>38 before → 54 after</small>
+                </div>
+                <div class="performance-case-study-result">
+                  <strong>+67%</strong>
+                  <span>Website clicks</span>
+                  <small>120 before → 200 after</small>
+                </div>
+              </div>
+              <p class="performance-case-study-note">Sample figures for this design preview only; replace with verified client data before publishing as a real case study.</p>
+            </div>
           </article>
         </div>
         <p class="performance-disclaimer">Illustrative figures only, not client results. Actual performance varies and should be measured using verified profile and website analytics.</p>
@@ -1047,14 +1096,6 @@
             <p>Distance refers to the physical gap between the person searching and your business. It cannot be optimized or purchased
               What you can control are other elements: a complete profile, genuine reviews, and a website that aligns with your profile. These factors increase your chances of appearing in search results where your proximity to the user works in your favor.</p>
           </li>
-          <li class="maps-visibility-card service-card reveal">
-            <div class="service-card-top">
-              <span class="service-number" aria-hidden="true">04</span>
-              <span class="service-step-label">Local trust</span>
-            </div>
-            <h3>Your local presence needs strengthening</h3>
-            <p>Consistent business details, a helpful website and genuine customer reviews can support trust and visibility.</p>
-          </li>
         </ol>
       </div>
     </section>
@@ -1095,26 +1136,26 @@
           <article class="review-card reveal">
             <div class="review-card-top">
               <span class="review-card-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M10 11H5.5A1.5 1.5 0 0 1 4 9.5v-3A1.5 1.5 0 0 1 5.5 5H10v6Zm0 0c0 4-1.6 6.2-5 7m15-7h-4.5A1.5 1.5 0 0 1 14 9.5v-3A1.5 1.5 0 0 1 15.5 5H20v6Zm0 0c0 4-1.6 6.2-5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span class="review-card-label">Example quote</span>
+              <span class="review-card-label">CS PAVING AND BUILDING</span>
             </div>
-            <blockquote>“FA DIGITAL understood the feeling of my brand and created a website that feels calm, personal and easy to use.”</blockquote>
-            <footer><strong>Sarah</strong><span>Website project · illustrative example</span></footer>
+            <blockquote>“From no online presence to gettingeads every month through the website and google maps profile”</blockquote>
+            <footer><strong>Neil</strong><span>Website Paving and building</span></footer>
           </article>
           <article class="review-card reveal">
             <div class="review-card-top">
               <span class="review-card-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M10 11H5.5A1.5 1.5 0 0 1 4 9.5v-3A1.5 1.5 0 0 1 5.5 5H10v6Zm0 0c0 4-1.6 6.2-5 7m15-7h-4.5A1.5 1.5 0 0 1 14 9.5v-3A1.5 1.5 0 0 1 15.5 5H20v6Zm0 0c0 4-1.6 6.2-5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span class="review-card-label">Example quote</span>
+              <span class="review-card-label">The Pilates Hub</span>
             </div>
-            <blockquote>“The new website makes our services much clearer and gives customers a simple way to request a quote.”</blockquote>
-            <footer><strong>James</strong><span>Groundcare project · illustrative example</span></footer>
+            <blockquote>“We designed and built a website for Hollie’s online pilates studio.”</blockquote>
+            <footer><strong>Hollie</strong><span>Website Pilates</span></footer>
           </article>
           <article class="review-card reveal">
             <div class="review-card-top">
               <span class="review-card-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M10 11H5.5A1.5 1.5 0 0 1 4 9.5v-3A1.5 1.5 0 0 1 5.5 5H10v6Zm0 0c0 4-1.6 6.2-5 7m15-7h-4.5A1.5 1.5 0 0 1 14 9.5v-3A1.5 1.5 0 0 1 15.5 5H20v6Zm0 0c0 4-1.6 6.2-5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <span class="review-card-label">Example quote</span>
+              <span class="review-card-label">Groundcare Bridgnorth</span>
             </div>
-            <blockquote>“We finally have a clear, professional website that makes it easy for local customers to call or ask for a quote.”</blockquote>
-            <footer><strong>C. Smith</strong><span>Paving project · illustrative example</span></footer>
+            <blockquote>“We’ve put his business on the map building a website and google maps profile.”</blockquote>
+            <footer><strong>Burt</strong><span>Website Groundcare</span></footer>
           </article>
         </div>
         <p class="reviews-note">These are illustrative example quotes, not verified customer reviews. Replace them with approved client feedback before publishing.</p>
@@ -1256,14 +1297,14 @@
           <div>
             <span class="eyebrow">Quick enquiry</span>
             <h2 id="contact-dialog-title">Let’s get started.</h2>
-            <p id="contact-dialog-description">Share your email and phone number. We’ll follow up by email with a few questions about your business.</p>
+            <p id="contact-dialog-description">Share your business name and either your email address or phone number. We’ll follow up using the contact detail you provide.</p>
           </div>
           <button class="contact-dialog-close" type="button" data-close-contact-dialog aria-label="Close enquiry form"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
         </div>
         <form class="contact-dialog-form" id="quick-contact-form">
-          <div class="field"><label for="quick-email">Email address</label><input id="quick-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="quick-phone">Phone number</label><input id="quick-phone" name="phone" type="tel" autocomplete="tel" required></div>
-          <button class="button contact-dialog-submit" type="submit">Continue by email <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="field"><label for="quick-business">Business name</label><input id="quick-business" name="business" type="text" autocomplete="organization" required></div>
+          <div class="field"><label for="quick-contact">Email address or phone number</label><input id="quick-contact" name="contact" type="text" autocomplete="off" required></div>
+          <button class="button contact-dialog-submit" type="submit">Send enquiry <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <p class="form-status" id="quick-form-status" role="status" aria-live="polite"></p>
           <p class="contact-dialog-privacy">We’ll only use your details to respond to your enquiry. See our <a href="https://www.fadigitalmarketing.co.uk/privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</p>
         </form>
@@ -2072,13 +2113,26 @@
       window.location.href = `mailto:hello@fadigitalmarketing.co.uk?subject=${subject}&body=${body}`;
     });
 
-    document.querySelector("#quick-contact-form").addEventListener("submit", (event) => {
+    const quickContactForm = document.querySelector("#quick-contact-form");
+    const quickContactInput = quickContactForm.querySelector("#quick-contact");
+    const validateQuickContact = () => {
+      const value = quickContactInput.value.trim();
+      const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+      const phoneDigits = value.replace(/\D/g, "");
+      const isPhone = /^\+?[\d\s().-]+$/.test(value) && phoneDigits.length >= 7 && phoneDigits.length <= 15;
+      quickContactInput.setCustomValidity(
+        !value ? "Enter your email address or phone number." :
+          isEmail || isPhone ? "" : "Enter a valid email address or phone number."
+      );
+    };
+    quickContactInput.addEventListener("input", validateQuickContact);
+    quickContactForm.addEventListener("submit", (event) => {
       event.preventDefault();
       const form = event.currentTarget;
       const data = new FormData(form);
       const subject = encodeURIComponent("New website enquiry");
       const body = encodeURIComponent(
-        `Email address: ${data.get("email")}\nPhone number: ${data.get("phone")}\n\nPlease reply by email with the follow-up questions for this enquiry.`
+        `Business name: ${data.get("business")}\nPreferred contact (email or phone): ${data.get("contact")}\n\nPlease reply using the contact detail provided.`
       );
       document.querySelector("#quick-form-status").textContent = "Your email app will open with this message. Press Send to complete your enquiry.";
       window.location.href = `mailto:hello@fadigitalmarketing.co.uk?subject=${subject}&body=${body}`;
